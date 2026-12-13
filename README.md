@@ -1,5 +1,5 @@
 # Shiran Mamistvalov  
---
+-----------------------
  *Frontend && Mobile Developer | React / React-Native | JavaScript Explorer* 
 
 ##  Tech Stack & Tools  
@@ -57,7 +57,9 @@
 
 ---
 ##  Contact me 
-- 📫 Reach me at: [mamistvalovshiran25@gmail.com] 
+- Reach me at:
+- 📫Mail : [mamistvalovshiran25@gmail.com]
+- 💼Linkedin: [linkedin.com/in/shiran-mamistvalov]
 <!--
 ## 🤝 Let’s Connect
 - 📫 Reach me at: [your-email@example.com]  
