@@ -2,7 +2,7 @@
 --
 🎯 *Frontend && Mobile Developer | React / React-Native | JavaScript Explorer* 
 
-## 🚀 Tech Stack & Tools  
+##  Tech Stack & Tools  
 
 <p align="left">
   <!-- Languages -->
@@ -32,15 +32,15 @@
 
 ---
 
-## 🌟 About Me
-- 💻 Passionate about crafting modern, user-friendly **web & mobile apps**  
-- ⚛️ Skilled in **React, React Native, JavaScript, HTML, CSS**  
-- 🎨 Familiar with **UI/UX design** using **Figma**  
-- 📚 Constantly learning and exploring new technologies  
-- 🎖️ Recently completed my **army service**, now fully focused on development
+## About Me
+-  Passionate about crafting modern, user-friendly **web & mobile apps**  
+-  Skilled in **React, React Native, JavaScript, HTML, CSS**  
+-  Familiar with **UI/UX design** using **Figma**  
+-  Constantly learning and exploring new technologies  
+-  Recently completed my **army service**, now fully focused on development
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 - **Languages:** JavaScript (ES6+), HTML5, CSS3  
 - **Frontend:** React, Redux, TailwindCSS, Bootstrap  
 - **Mobile:** React Native
@@ -56,7 +56,7 @@
 - Contributing to open source and collaborating on interesting projects  
 
 ---
-## 🤝 Contact me 
+##  Contact me 
 - 📫 Reach me at: [mamistvalovshiran25@gmail.com] 
 <!--
 ## 🤝 Let’s Connect
